@@ -1,0 +1,112 @@
+/* Beans & Dreams website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    color: #593D30;
+    background: #F5EBDD;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(
+        135deg, #F5EBDD, #D7C5DF
+    );
+}
+
+.auth-card {
+    background: #FFFDF9;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(89, 61, 48, 0.15);
+}
+
+h1, h2, p {
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.slogan {
+    color: #916C58;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C9B5A5;
+    border-radius: 8px;
+    background: #FFFDF9;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #916C58;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: #593D30;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #916C58;
+}
+
+a {
+    color: #593D30;
+    font-weight: bold;
+}
+
+.error {
+    color: #A12626;
+    background: #FCE8E8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+.success {
+    color: #285C35;
+    background: #E4F2E7;
+    padding: 12px;
+    border-radius: 8px;
+}
