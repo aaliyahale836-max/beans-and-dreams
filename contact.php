@@ -70,9 +70,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     <title>Contact Us | Beans &amp; Dreams</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-</head>
+<</head>
 
 <body>
 
@@ -137,6 +137,13 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <h3>Location</h3>
 
             <p>St. George's, Grenada</p>
+            <p>
+    <a href="https://www.puregrenada.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Explore Beautiful Grenada
+    </a>
+</p>
 
             <h3>Email</h3>
 
@@ -311,6 +318,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     updateCount();
 
 </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+<script>
+document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function(element) {
+    new bootstrap.Tooltip(element);
+});
+</script>
 </body>
 </html>

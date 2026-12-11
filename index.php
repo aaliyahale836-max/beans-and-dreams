@@ -15,6 +15,7 @@ if (!isset($_SESSION["user_id"])) {
 
     <title>Beans &amp; Dreams | Home</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -128,13 +129,48 @@ if (!isset($_SESSION["user_id"])) {
         </section>
 
     </main>
+<section class="container py-4 text-center">
 
+    <h2>Discover Your Next Experience</h2>
+
+    <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+
+        <a href="menu.php"
+           class="btn btn-outline-dark"
+           data-bs-toggle="tooltip"
+           data-bs-title="Explore our delicious drinks and treats">
+            Explore Our Menu
+        </a>
+
+        <a href="pottery.php"
+           class="btn btn-outline-dark"
+           data-bs-toggle="tooltip"
+           data-bs-title="Create your own pottery masterpiece">
+            Book Pottery
+        </a>
+
+        <a href="contact.php"
+           class="btn btn-outline-dark"
+           data-bs-toggle="tooltip"
+           data-bs-title="Get in touch with our team">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
     <footer class="site-footer">
         <h3>Beans &amp; Dreams</h3>
         <p>Sip. Create. Dream.</p>
         <p>&copy; <?= date("Y") ?> Beans &amp; Dreams.
             All rights reserved.</p>
     </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+<script>
+document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function(element) {
+    new bootstrap.Tooltip(element);
+});
+</script>
 </body>
 </html>
